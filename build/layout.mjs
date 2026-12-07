@@ -34,8 +34,8 @@ export const pageHead = (title, description, extra = "") => `<!doctype html>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${title} · DRESSPH HOTELS</title>
 <meta name="description" content="${description}">
-<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+<link href="assets/vendor/bootstrap.min.css" rel="stylesheet">
+<link href="assets/vendor/bootstrap-icons.css" rel="stylesheet">
 <link href="assets/css/style.css" rel="stylesheet">
 ${extra}
 </head>`;
@@ -223,7 +223,7 @@ ${siteHeader(active)}
 <main>${body}</main>
 ${siteFooter()}
 ${floatingUI()}
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="assets/vendor/bootstrap.bundle.min.js"></script>
 <script src="assets/js/app.js"></script>
 ${scripts}
 </body>
@@ -367,7 +367,7 @@ export function appShell({
 </div>
 ${themePanel()}
 ${floatingUI()}
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="assets/vendor/bootstrap.bundle.min.js"></script>
 <script src="assets/js/app.js"></script>
 ${scripts}
 </body>
@@ -397,7 +397,7 @@ export const authShell = ({ title, body }) => `${pageHead(title, "DRESSPH HOTELS
   </div>
 </div>
 ${themePanel()}
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="assets/vendor/bootstrap.bundle.min.js"></script>
 <script src="assets/js/app.js"></script>
 </body>
 </html>`;
