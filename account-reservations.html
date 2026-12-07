@@ -1,0 +1,373 @@
+<!doctype html>
+<html lang="en" data-bs-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>My reservations · DRESSPH HOTELS</title>
+<meta name="description" content="DRESSPH HOTELS — My reservations">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+<link href="assets/css/style.css" rel="stylesheet">
+
+</head>
+<body>
+<div class="app-shell">
+  <aside class="sidebar light">
+    <a class="sb-brand text-decoration-none" href="account.html">
+      <span class="mark" style="width:28px;height:28px;border-radius:4px;background:var(--dp-gold);color:var(--dp-navy);display:grid;place-items:center;font-family:var(--dp-display);font-weight:700">D</span>
+      <span><span class="name d-block">DRESSPH</span><span class="sub d-block">MEMBER AREA</span></span>
+    </a>
+    <div class="sb-user">
+      <span class="avatar" style="background:var(--dp-soft);color:var(--dp-gold)">CR</span>
+      <div>
+        <div class="nm">Camille Reyes</div>
+        <div class="rl">Member since 2022 · Gold</div>
+      </div>
+    </div>
+    <div class="sb-group">MY ACCOUNT</div>
+    <a class="sb-link " href="account.html"><i class="bi bi-grid-1x2"></i><span>Overview</span></a><a class="sb-link active" href="account-reservations.html"><i class="bi bi-calendar-check"></i><span>My reservations</span></a><a class="sb-link " href="account-saved.html"><i class="bi bi-heart"></i><span>Saved hotels</span></a><a class="sb-link " href="account.html#history"><i class="bi bi-clock-history"></i><span>Travel history</span></a><a class="sb-link " href="account.html#reviews"><i class="bi bi-star"></i><span>My reviews</span></a><a class="sb-link " href="account.html#profile"><i class="bi bi-person"></i><span>Personal information</span></a><a class="sb-link " href="account.html#security"><i class="bi bi-shield-lock"></i><span>Security settings</span></a><a class="sb-link " href="account.html#notifications"><i class="bi bi-bell"></i><span>Notifications</span></a><a class="sb-link " href="about.html#contact"><i class="bi bi-life-buoy"></i><span>Help & support</span></a>
+    <div class="sb-group">SHORTCUTS</div>
+    <a class="sb-link" href="index.html"><i class="bi bi-box-arrow-up-right"></i><span>View public site</span></a>
+    <a class="sb-link" href="partner.html"><i class="bi bi-arrow-left-right"></i><span>Switch workspace</span></a>
+    <a class="sb-link" href="login.html"><i class="bi bi-box-arrow-right"></i><span>Sign out</span></a>
+  </aside>
+  <div class="app-main">
+    <div class="app-topbar">
+      <div>
+        <h1 class="app-title">My reservations</h1>
+        <div class="app-sub">2 upcoming · 4 completed · 1 cancelled</div>
+      </div>
+      <div class="d-flex align-items-center gap-2">
+        
+        <button class="btn-icon" id="themeToggle" aria-label="Appearance"><i class="bi bi-sun-moon" id="themeIcon"></i></button>
+        <a class="btn btn-outline-ink btn-sm d-none d-md-inline-flex" href="account-reservations.html"><i class="bi bi-bell me-1"></i> Inbox</a>
+        <a class="btn btn-brand btn-sm" href="hotels.html"><i class="bi bi-plus-lg me-1"></i> Book a stay</a>
+      </div>
+    </div>
+    <div class="app-content">
+<div class="d-flex flex-wrap justify-content-between align-items-end gap-2 mb-3">
+  <div>
+    <h1 class="h4 mb-1">Your reservations</h1>
+    <p class="lead-sm mb-0">Everything you have booked with DRESSPH, newest first.</p>
+  </div>
+  <div class="d-flex gap-2">
+    <button class="btn btn-outline-ink btn-sm" data-action="export"><i class="bi bi-download me-1"></i>Download all</button>
+    <a class="btn btn-brand btn-sm" href="hotels.html">Book another stay</a>
+  </div>
+</div>
+
+<ul class="nav nav-tabs mb-3">
+  <li class="nav-item"><button class="nav-link active" data-bs-toggle="tab" data-bs-target="#tab-all">All <span class="muted">7</span></button></li>
+  <li class="nav-item"><button class="nav-link" data-bs-toggle="tab" data-bs-target="#tab-upcoming">Upcoming <span class="muted">2</span></button></li>
+  <li class="nav-item"><button class="nav-link" data-bs-toggle="tab" data-bs-target="#tab-completed">Completed <span class="muted">4</span></button></li>
+  <li class="nav-item"><button class="nav-link" data-bs-toggle="tab" data-bs-target="#tab-cancelled">Cancelled <span class="muted">1</span></button></li>
+</ul>
+
+<div class="tab-content">
+  
+      <div class="tab-pane fade show active" id="tab-all">
+        
+            <div class="card mb-3">
+              <div class="row g-0">
+                <div class="col-md-2 image-ph" style="min-height:130px"><img src="" alt="DressPH Ocean Resort" class=""></div>
+                <div class="col-md-7 p-3">
+                  <div class="d-flex justify-content-between align-items-center gap-2">
+                    <div>
+                      <h3 class="mb-0" style="font-size:1.1rem">DressPH Ocean Resort</h3>
+                      <div style="font-size:.74rem;color:var(--dp-muted)">El Nido, Palawan · Deluxe Garden Room</div>
+                    </div>
+                    <span class="badge-soft badge-success"><span class="badge-dot"></span>Upcoming</span>
+                  </div>
+                  <div class="d-flex flex-wrap gap-4 mt-3" style="font-size:.72rem">
+                    <div><div style="font-size:.56rem;letter-spacing:.12em;color:var(--dp-muted);font-weight:700">DATES</div><div style="font-weight:600;color:var(--dp-ink)">12 – 16 Mar 2025</div></div><div><div style="font-size:.56rem;letter-spacing:.12em;color:var(--dp-muted);font-weight:700">NIGHTS</div><div style="font-weight:600;color:var(--dp-ink)">4 nights</div></div><div><div style="font-size:.56rem;letter-spacing:.12em;color:var(--dp-muted);font-weight:700">GUESTS</div><div style="font-weight:600;color:var(--dp-ink)">2 adults</div></div><div><div style="font-size:.56rem;letter-spacing:.12em;color:var(--dp-muted);font-weight:700">REFERENCE</div><div style="font-weight:600;color:var(--dp-ink)">DR-48213</div></div>
+                  </div>
+                  <div class="mt-2" style="font-size:.72rem;color:var(--dp-success)"><i class="bi bi-check-circle me-1"></i>Paid in full · ₱37,856</div>
+                </div>
+                <div class="col-md-3 p-3 text-md-end border-start border-line">
+                  <div style="font-size:1.1rem;font-weight:600;color:var(--dp-ink)">₱37,856</div>
+                  <div style="font-size:.66rem;color:var(--dp-muted)">total · taxes included</div>
+                  <div class="d-grid gap-1 mt-2">
+                    <a class="btn btn-brand btn-sm" href="booking.html">View booking</a>
+                    <button class="btn btn-ghost btn-sm text-danger" data-bs-toggle="modal" data-bs-target="#cancelModal">Cancel reservation</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="card mb-3">
+              <div class="row g-0">
+                <div class="col-md-2 image-ph" style="min-height:130px"><img src="" alt="Highlands Retreat" class=""></div>
+                <div class="col-md-7 p-3">
+                  <div class="d-flex justify-content-between align-items-center gap-2">
+                    <div>
+                      <h3 class="mb-0" style="font-size:1.1rem">Highlands Retreat</h3>
+                      <div style="font-size:.74rem;color:var(--dp-muted)">Baguio, Benguet · Pine Suite</div>
+                    </div>
+                    <span class="badge-soft badge-success"><span class="badge-dot"></span>Upcoming</span>
+                  </div>
+                  <div class="d-flex flex-wrap gap-4 mt-3" style="font-size:.72rem">
+                    <div><div style="font-size:.56rem;letter-spacing:.12em;color:var(--dp-muted);font-weight:700">DATES</div><div style="font-weight:600;color:var(--dp-ink)">28 Feb – 02 Mar 2025</div></div><div><div style="font-size:.56rem;letter-spacing:.12em;color:var(--dp-muted);font-weight:700">NIGHTS</div><div style="font-weight:600;color:var(--dp-ink)">2 nights</div></div><div><div style="font-size:.56rem;letter-spacing:.12em;color:var(--dp-muted);font-weight:700">GUESTS</div><div style="font-weight:600;color:var(--dp-ink)">2 adults</div></div><div><div style="font-size:.56rem;letter-spacing:.12em;color:var(--dp-muted);font-weight:700">REFERENCE</div><div style="font-weight:600;color:var(--dp-ink)">DR-47822</div></div>
+                  </div>
+                  <div class="mt-2" style="font-size:.72rem;color:var(--dp-success)"><i class="bi bi-check-circle me-1"></i>Paid in full · ₱9,600</div>
+                </div>
+                <div class="col-md-3 p-3 text-md-end border-start border-line">
+                  <div style="font-size:1.1rem;font-weight:600;color:var(--dp-ink)">₱9,600</div>
+                  <div style="font-size:.66rem;color:var(--dp-muted)">total · taxes included</div>
+                  <div class="d-grid gap-1 mt-2">
+                    <a class="btn btn-brand btn-sm" href="booking.html">View booking</a>
+                    <button class="btn btn-ghost btn-sm text-danger" data-bs-toggle="modal" data-bs-target="#cancelModal">Cancel reservation</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="card mb-3">
+              <div class="row g-0">
+                <div class="col-md-2 image-ph" style="min-height:130px"><img src="" alt="Bohol Tropical Haven" class=""></div>
+                <div class="col-md-7 p-3">
+                  <div class="d-flex justify-content-between align-items-center gap-2">
+                    <div>
+                      <h3 class="mb-0" style="font-size:1.1rem">Bohol Tropical Haven</h3>
+                      <div style="font-size:.74rem;color:var(--dp-muted)">Panglao, Bohol · Garden Villa</div>
+                    </div>
+                    <span class="badge-soft badge-neutral"><span class="badge-dot"></span>Completed</span>
+                  </div>
+                  <div class="d-flex flex-wrap gap-4 mt-3" style="font-size:.72rem">
+                    <div><div style="font-size:.56rem;letter-spacing:.12em;color:var(--dp-muted);font-weight:700">DATES</div><div style="font-weight:600;color:var(--dp-ink)">14 – 17 Aug 2024</div></div><div><div style="font-size:.56rem;letter-spacing:.12em;color:var(--dp-muted);font-weight:700">NIGHTS</div><div style="font-weight:600;color:var(--dp-ink)">3 nights</div></div><div><div style="font-size:.56rem;letter-spacing:.12em;color:var(--dp-muted);font-weight:700">GUESTS</div><div style="font-weight:600;color:var(--dp-ink)">4 guests</div></div><div><div style="font-size:.56rem;letter-spacing:.12em;color:var(--dp-muted);font-weight:700">REFERENCE</div><div style="font-weight:600;color:var(--dp-ink)">DR-47220</div></div>
+                  </div>
+                  <div class="mt-2" style="font-size:.72rem;color:var(--dp-success)"><i class="bi bi-check-circle me-1"></i>Paid in full · ₱28,400</div>
+                </div>
+                <div class="col-md-3 p-3 text-md-end border-start border-line">
+                  <div style="font-size:1.1rem;font-weight:600;color:var(--dp-ink)">₱28,400</div>
+                  <div style="font-size:.66rem;color:var(--dp-muted)">total · taxes included</div>
+                  <div class="d-grid gap-1 mt-2">
+                    <a class="btn btn-outline-ink btn-sm" href="booking.html">View receipt</a>
+                    
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="card mb-3">
+              <div class="row g-0">
+                <div class="col-md-2 image-ph" style="min-height:130px"><img src="" alt="Tagaytay Ridge Hotel" class=""></div>
+                <div class="col-md-7 p-3">
+                  <div class="d-flex justify-content-between align-items-center gap-2">
+                    <div>
+                      <h3 class="mb-0" style="font-size:1.1rem">Tagaytay Ridge Hotel</h3>
+                      <div style="font-size:.74rem;color:var(--dp-muted)">Tagaytay, Cavite · Ridge Room</div>
+                    </div>
+                    <span class="badge-soft badge-error"><span class="badge-dot"></span>Cancelled</span>
+                  </div>
+                  <div class="d-flex flex-wrap gap-4 mt-3" style="font-size:.72rem">
+                    <div><div style="font-size:.56rem;letter-spacing:.12em;color:var(--dp-muted);font-weight:700">DATES</div><div style="font-weight:600;color:var(--dp-ink)">02 – 03 May 2024</div></div><div><div style="font-size:.56rem;letter-spacing:.12em;color:var(--dp-muted);font-weight:700">NIGHTS</div><div style="font-weight:600;color:var(--dp-ink)">1 night</div></div><div><div style="font-size:.56rem;letter-spacing:.12em;color:var(--dp-muted);font-weight:700">GUESTS</div><div style="font-weight:600;color:var(--dp-ink)">2 adults</div></div><div><div style="font-size:.56rem;letter-spacing:.12em;color:var(--dp-muted);font-weight:700">REFERENCE</div><div style="font-weight:600;color:var(--dp-ink)">DR-46990</div></div>
+                  </div>
+                  <div class="mt-2" style="font-size:.72rem;color:var(--dp-success)"><i class="bi bi-check-circle me-1"></i>Paid in full · ₱8,900</div>
+                </div>
+                <div class="col-md-3 p-3 text-md-end border-start border-line">
+                  <div style="font-size:1.1rem;font-weight:600;color:var(--dp-ink)">₱8,900</div>
+                  <div style="font-size:.66rem;color:var(--dp-muted)">total · taxes included</div>
+                  <div class="d-grid gap-1 mt-2">
+                    <a class="btn btn-outline-ink btn-sm" href="booking.html">View receipt</a>
+                    
+                  </div>
+                </div>
+              </div>
+            </div>
+      </div>
+      <div class="tab-pane fade " id="tab-upcoming">
+        
+            <div class="card mb-3">
+              <div class="row g-0">
+                <div class="col-md-2 image-ph" style="min-height:130px"><img src="" alt="DressPH Ocean Resort" class=""></div>
+                <div class="col-md-7 p-3">
+                  <div class="d-flex justify-content-between align-items-center gap-2">
+                    <div>
+                      <h3 class="mb-0" style="font-size:1.1rem">DressPH Ocean Resort</h3>
+                      <div style="font-size:.74rem;color:var(--dp-muted)">El Nido, Palawan · Deluxe Garden Room</div>
+                    </div>
+                    <span class="badge-soft badge-success"><span class="badge-dot"></span>Upcoming</span>
+                  </div>
+                  <div class="d-flex flex-wrap gap-4 mt-3" style="font-size:.72rem">
+                    <div><div style="font-size:.56rem;letter-spacing:.12em;color:var(--dp-muted);font-weight:700">DATES</div><div style="font-weight:600;color:var(--dp-ink)">12 – 16 Mar 2025</div></div><div><div style="font-size:.56rem;letter-spacing:.12em;color:var(--dp-muted);font-weight:700">NIGHTS</div><div style="font-weight:600;color:var(--dp-ink)">4 nights</div></div><div><div style="font-size:.56rem;letter-spacing:.12em;color:var(--dp-muted);font-weight:700">GUESTS</div><div style="font-weight:600;color:var(--dp-ink)">2 adults</div></div><div><div style="font-size:.56rem;letter-spacing:.12em;color:var(--dp-muted);font-weight:700">REFERENCE</div><div style="font-weight:600;color:var(--dp-ink)">DR-48213</div></div>
+                  </div>
+                  <div class="mt-2" style="font-size:.72rem;color:var(--dp-success)"><i class="bi bi-check-circle me-1"></i>Paid in full · ₱37,856</div>
+                </div>
+                <div class="col-md-3 p-3 text-md-end border-start border-line">
+                  <div style="font-size:1.1rem;font-weight:600;color:var(--dp-ink)">₱37,856</div>
+                  <div style="font-size:.66rem;color:var(--dp-muted)">total · taxes included</div>
+                  <div class="d-grid gap-1 mt-2">
+                    <a class="btn btn-brand btn-sm" href="booking.html">View booking</a>
+                    <button class="btn btn-ghost btn-sm text-danger" data-bs-toggle="modal" data-bs-target="#cancelModal">Cancel reservation</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="card mb-3">
+              <div class="row g-0">
+                <div class="col-md-2 image-ph" style="min-height:130px"><img src="" alt="Highlands Retreat" class=""></div>
+                <div class="col-md-7 p-3">
+                  <div class="d-flex justify-content-between align-items-center gap-2">
+                    <div>
+                      <h3 class="mb-0" style="font-size:1.1rem">Highlands Retreat</h3>
+                      <div style="font-size:.74rem;color:var(--dp-muted)">Baguio, Benguet · Pine Suite</div>
+                    </div>
+                    <span class="badge-soft badge-success"><span class="badge-dot"></span>Upcoming</span>
+                  </div>
+                  <div class="d-flex flex-wrap gap-4 mt-3" style="font-size:.72rem">
+                    <div><div style="font-size:.56rem;letter-spacing:.12em;color:var(--dp-muted);font-weight:700">DATES</div><div style="font-weight:600;color:var(--dp-ink)">28 Feb – 02 Mar 2025</div></div><div><div style="font-size:.56rem;letter-spacing:.12em;color:var(--dp-muted);font-weight:700">NIGHTS</div><div style="font-weight:600;color:var(--dp-ink)">2 nights</div></div><div><div style="font-size:.56rem;letter-spacing:.12em;color:var(--dp-muted);font-weight:700">GUESTS</div><div style="font-weight:600;color:var(--dp-ink)">2 adults</div></div><div><div style="font-size:.56rem;letter-spacing:.12em;color:var(--dp-muted);font-weight:700">REFERENCE</div><div style="font-weight:600;color:var(--dp-ink)">DR-47822</div></div>
+                  </div>
+                  <div class="mt-2" style="font-size:.72rem;color:var(--dp-success)"><i class="bi bi-check-circle me-1"></i>Paid in full · ₱9,600</div>
+                </div>
+                <div class="col-md-3 p-3 text-md-end border-start border-line">
+                  <div style="font-size:1.1rem;font-weight:600;color:var(--dp-ink)">₱9,600</div>
+                  <div style="font-size:.66rem;color:var(--dp-muted)">total · taxes included</div>
+                  <div class="d-grid gap-1 mt-2">
+                    <a class="btn btn-brand btn-sm" href="booking.html">View booking</a>
+                    <button class="btn btn-ghost btn-sm text-danger" data-bs-toggle="modal" data-bs-target="#cancelModal">Cancel reservation</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+      </div>
+      <div class="tab-pane fade " id="tab-completed">
+        
+            <div class="card mb-3">
+              <div class="row g-0">
+                <div class="col-md-2 image-ph" style="min-height:130px"><img src="" alt="Bohol Tropical Haven" class=""></div>
+                <div class="col-md-7 p-3">
+                  <div class="d-flex justify-content-between align-items-center gap-2">
+                    <div>
+                      <h3 class="mb-0" style="font-size:1.1rem">Bohol Tropical Haven</h3>
+                      <div style="font-size:.74rem;color:var(--dp-muted)">Panglao, Bohol · Garden Villa</div>
+                    </div>
+                    <span class="badge-soft badge-neutral"><span class="badge-dot"></span>Completed</span>
+                  </div>
+                  <div class="d-flex flex-wrap gap-4 mt-3" style="font-size:.72rem">
+                    <div><div style="font-size:.56rem;letter-spacing:.12em;color:var(--dp-muted);font-weight:700">DATES</div><div style="font-weight:600;color:var(--dp-ink)">14 – 17 Aug 2024</div></div><div><div style="font-size:.56rem;letter-spacing:.12em;color:var(--dp-muted);font-weight:700">NIGHTS</div><div style="font-weight:600;color:var(--dp-ink)">3 nights</div></div><div><div style="font-size:.56rem;letter-spacing:.12em;color:var(--dp-muted);font-weight:700">GUESTS</div><div style="font-weight:600;color:var(--dp-ink)">4 guests</div></div><div><div style="font-size:.56rem;letter-spacing:.12em;color:var(--dp-muted);font-weight:700">REFERENCE</div><div style="font-weight:600;color:var(--dp-ink)">DR-47220</div></div>
+                  </div>
+                  <div class="mt-2" style="font-size:.72rem;color:var(--dp-success)"><i class="bi bi-check-circle me-1"></i>Paid in full · ₱28,400</div>
+                </div>
+                <div class="col-md-3 p-3 text-md-end border-start border-line">
+                  <div style="font-size:1.1rem;font-weight:600;color:var(--dp-ink)">₱28,400</div>
+                  <div style="font-size:.66rem;color:var(--dp-muted)">total · taxes included</div>
+                  <div class="d-grid gap-1 mt-2">
+                    <a class="btn btn-outline-ink btn-sm" href="booking.html">View receipt</a>
+                    
+                  </div>
+                </div>
+              </div>
+            </div>
+      </div>
+      <div class="tab-pane fade " id="tab-cancelled">
+        
+            <div class="card mb-3">
+              <div class="row g-0">
+                <div class="col-md-2 image-ph" style="min-height:130px"><img src="" alt="Tagaytay Ridge Hotel" class=""></div>
+                <div class="col-md-7 p-3">
+                  <div class="d-flex justify-content-between align-items-center gap-2">
+                    <div>
+                      <h3 class="mb-0" style="font-size:1.1rem">Tagaytay Ridge Hotel</h3>
+                      <div style="font-size:.74rem;color:var(--dp-muted)">Tagaytay, Cavite · Ridge Room</div>
+                    </div>
+                    <span class="badge-soft badge-error"><span class="badge-dot"></span>Cancelled</span>
+                  </div>
+                  <div class="d-flex flex-wrap gap-4 mt-3" style="font-size:.72rem">
+                    <div><div style="font-size:.56rem;letter-spacing:.12em;color:var(--dp-muted);font-weight:700">DATES</div><div style="font-weight:600;color:var(--dp-ink)">02 – 03 May 2024</div></div><div><div style="font-size:.56rem;letter-spacing:.12em;color:var(--dp-muted);font-weight:700">NIGHTS</div><div style="font-weight:600;color:var(--dp-ink)">1 night</div></div><div><div style="font-size:.56rem;letter-spacing:.12em;color:var(--dp-muted);font-weight:700">GUESTS</div><div style="font-weight:600;color:var(--dp-ink)">2 adults</div></div><div><div style="font-size:.56rem;letter-spacing:.12em;color:var(--dp-muted);font-weight:700">REFERENCE</div><div style="font-weight:600;color:var(--dp-ink)">DR-46990</div></div>
+                  </div>
+                  <div class="mt-2" style="font-size:.72rem;color:var(--dp-success)"><i class="bi bi-check-circle me-1"></i>Paid in full · ₱8,900</div>
+                </div>
+                <div class="col-md-3 p-3 text-md-end border-start border-line">
+                  <div style="font-size:1.1rem;font-weight:600;color:var(--dp-ink)">₱8,900</div>
+                  <div style="font-size:.66rem;color:var(--dp-muted)">total · taxes included</div>
+                  <div class="d-grid gap-1 mt-2">
+                    <a class="btn btn-outline-ink btn-sm" href="booking.html">View receipt</a>
+                    
+                  </div>
+                </div>
+              </div>
+            </div>
+      </div>
+</div>
+
+<div class="modal fade" id="cancelModal" tabindex="-1">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header border-line">
+        <div>
+          <h5 class="modal-title mb-0">Cancel DR-48213?</h5>
+          <div style="font-size:.72rem;color:var(--dp-success)">Free cancellation until 10 Mar 2025, 2:00 PM</div>
+        </div>
+        <button class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+        <p style="font-size:.82rem">You will receive a full refund of ₱37,856 to your original payment method within 5–7 business days. This cannot be undone.</p>
+        <label class="d-flex gap-2 align-items-center p-2 border border-line rounded-1 mb-2" style="font-size:.8rem"><input type="radio" name="cancelMode"> Change dates instead</label>
+        <label class="d-flex gap-2 align-items-center p-2 border rounded-1" style="border-color:var(--dp-error);font-size:.8rem"><input type="radio" name="cancelMode" checked> Cancel and refund</label>
+      </div>
+      <div class="modal-footer border-line">
+        <button class="btn btn-outline-ink btn-sm" data-bs-dismiss="modal">Keep booking</button>
+        <button class="btn btn-danger-soft btn-sm" data-bs-dismiss="modal" data-action="cancel">Confirm cancellation</button>
+      </div>
+    </div>
+  </div>
+</div></div>
+  </div>
+</div>
+
+  <div class="theme-panel" id="themePanel">
+    <div class="d-flex justify-content-between align-items-center px-3 py-2 border-bottom border-line">
+      <span style="font-size:.78rem;font-weight:600;color:var(--dp-ink)">Appearance</span>
+      <button class="btn-close btn-close-sm" type="button" onclick="document.getElementById('themePanel').classList.remove('open')" aria-label="Close"></button>
+    </div>
+    <div class="tp-body">
+      <div class="kicker mb-2">Mode</div>
+      <div class="pill-group w-100 mb-3">
+        <button class="pill flex-fill" data-theme-option="light"><i class="bi bi-sun"></i> Light</button>
+        <button class="pill flex-fill" data-theme-option="dark"><i class="bi bi-moon-stars"></i> Dark</button>
+        <button class="pill flex-fill" data-theme-option="auto"><i class="bi bi-display"></i> Auto</button>
+      </div>
+      <div class="kicker mb-2">Theme preset</div>
+      <div class="row g-2 mb-3">
+        <div class="col-6"><button class="preset" data-preset-option="ivory"><span class="sw"><span style="background:#F8F6F0"></span><span style="background:#172B36"></span><span style="background:#C5A46D"></span></span><span class="nm">Ivory Classic</span></button></div>
+        <div class="col-6"><button class="preset" data-preset-option="midnight"><span class="sw"><span style="background:#101C24"></span><span style="background:#F1EDE4"></span><span style="background:#5FB3AE"></span></span><span class="nm">Midnight Navy</span></button></div>
+        <div class="col-6"><button class="preset" data-preset-option="coastal"><span class="sw"><span style="background:#F3F7F6"></span><span style="background:#123A3B"></span><span style="background:#2D7374"></span></span><span class="nm">Coastal Teal</span></button></div>
+        <div class="col-6"><button class="preset" data-preset-option="sunset"><span class="sw"><span style="background:#FAF3EC"></span><span style="background:#2E2016"></span><span style="background:#C07A45"></span></span><span class="nm">Sunset Gold</span></button></div>
+      </div>
+      <div class="d-flex justify-content-between align-items-center">
+        <span style="font-size:.75rem;color:var(--dp-ink)">Compact layout</span>
+        <div class="form-check form-switch m-0"><input class="form-check-input" type="checkbox" id="compactToggle" onchange="document.body.classList.toggle('compact', this.checked)"></div>
+      </div>
+      <div class="d-flex justify-content-between mt-3">
+        <small class="text-muted">Saved to your browser</small>
+        <button class="btn btn-ghost p-0" onclick="localStorage.removeItem('dp-theme');localStorage.removeItem('dp-preset');location.reload()">Reset</a>
+      </div>
+    </div>
+  </div>
+
+  <button class="back-to-top" id="backToTop" aria-label="Back to top"><i class="bi bi-arrow-up"></i></button>
+  <button class="chat-fab" id="chatFab" aria-label="Support chat"><i class="bi bi-chat-dots"></i><span class="dot">1</span></button>
+  <div class="chat-panel" id="chatPanel">
+    <div class="chat-head">
+      <span class="avatar" style="background:#2e4652;color:var(--dp-gold)">MR</span>
+      <div class="flex-grow-1">
+        <div class="nm">Mika · DRESSPH Support</div>
+        <div class="st"><i class="bi bi-circle-fill" style="font-size:.35rem;color:#4fbf95"></i> Online · replies in ~2 min</div>
+      </div>
+      <button class="btn btn-sm text-white p-0" id="chatClose" aria-label="Close chat"><i class="bi bi-x-lg"></i></button>
+    </div>
+    <div class="chat-body" id="chatBody">
+      <div class="msg in">Hi! Planning a Palawan trip? I can check availability at DressPH Ocean Resort for 12–16 March.<span class="time">Mika · 2:04 PM</span></div>
+    </div>
+    <div class="chat-quick">
+      <button class="chip" data-quick="availability" style="font-size:.66rem">Check availability</button>
+      <button class="chip" data-quick="transfer" style="font-size:.66rem">Airport transfer</button>
+      <button class="chip" data-quick="cancellation" style="font-size:.66rem">Cancellation policy</button>
+    </div>
+    <form class="chat-input" id="chatForm">
+      <input id="chatInput" type="text" placeholder="Type your message…" aria-label="Message">
+      <button type="submit" aria-label="Send"><i class="bi bi-send"></i></button>
+    </form>
+  </div>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="assets/js/app.js"></script>
+
+</body>
+</html>

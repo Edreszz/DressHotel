@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en" data-bs-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sign in · DRESSPH HOTELS</title>
+<meta name="description" content="DRESSPH HOTELS — Sign in">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+<link href="assets/css/style.css" rel="stylesheet">
+
+</head>
+<body>
+<div class="row g-0 min-vh-100">
+  <div class="col-lg-5 d-none d-lg-block position-relative" style="background:var(--dp-navy)">
+    <div class="position-absolute top-0 start-0 w-100 h-100"><img src="" alt="Philippine coastline" class="w-100 h-100" style="object-fit:cover"></div>
+    <div class="position-absolute top-0 start-0 w-100 h-100" style="background:linear-gradient(180deg,rgba(14,31,39,.7),rgba(14,31,39,.95))"></div>
+    <div class="position-relative p-5 d-flex flex-column justify-content-between h-100">
+      <a class="brandmark" href="index.html">
+        <span class="mark" style="background:var(--dp-gold);color:var(--dp-navy)">D</span>
+        <span><span class="name d-block">DRESSPH</span><span class="sub d-block">HOTELS</span></span>
+      </a>
+      <div>
+        <div class="eyebrow eyebrow-gold mb-2">Member access</div>
+        <h2 class="text-white mb-2" style="max-width:14ch">Your islands are waiting.</h2>
+        <p style="color:#b9c4c6;font-size:.85rem">Trusted by 48,215 travellers across the Philippines.</p>
+      </div>
+    </div>
+  </div>
+  <div class="col-lg-7 d-flex align-items-center justify-content-center bg-surface p-4">
+    
+<div style="width:100%;max-width:392px">
+  <a class="brandmark mb-4" href="index.html"><span class="mark">D</span><span><span class="name d-block">DRESSPH</span><span class="sub d-block">HOTELS</span></span></a>
+  <h2 class="mb-1">Sign in to your account</h2>
+  <p class="lead-sm mb-4">Manage reservations, saved stays and travel details.</p>
+  <form onsubmit="event.preventDefault();window.location.href='account.html'">
+    
+  <div class="mb-3">
+    <label class="form-label">Email address</label>
+    <input class="form-control" type="email" value="camille.reyes@gmail.com" required>
+  </div>
+    <div class="mb-3">
+      <label class="form-label">Password</label>
+      <div class="input-group">
+        <input class="form-control" type="password" value="dressph2025" required id="pw">
+        <button class="btn btn-outline-ink" type="button" onclick="const i=document.getElementById('pw');i.type=i.type==='password'?'text':'password'"><i class="bi bi-eye"></i></button>
+      </div>
+    </div>
+    <div class="d-flex justify-content-between align-items-center mb-3">
+      <div class="form-check"><input class="form-check-input" type="checkbox" id="remember" checked><label class="form-check-label" for="remember" style="font-size:.78rem">Remember me</label></div>
+      <a href="forgot-password.html" style="font-size:.78rem;font-weight:600">Forgot password?</a>
+    </div>
+    <button class="btn btn-brand w-100" type="submit">Sign in</button>
+  </form>
+  
+  <div class="d-flex align-items-center gap-2 my-3">
+    <hr class="hr-line flex-grow-1"><span style="font-size:.7rem;color:var(--dp-muted)">or continue with</span><hr class="hr-line flex-grow-1">
+  </div>
+  <div class="d-flex gap-2">
+    <button class="btn btn-outline-ink flex-fill" data-action="reply"><i class="bi bi-google me-1"></i> Google</button>
+    <button class="btn btn-outline-ink flex-fill" data-action="reply"><i class="bi bi-facebook me-1"></i> Facebook</button>
+  </div>
+  <p class="text-center mt-4 mb-1" style="font-size:.78rem">New to DRESSPH? <a href="register.html" style="font-weight:600">Create an account</a></p>
+  <p class="text-center" style="font-size:.68rem;color:var(--dp-muted)">Demo: sign in with any values — you'll land on the customer dashboard.</p>
+  <div class="d-flex justify-content-center gap-3 mt-3" style="font-size:.7rem">
+    <a href="partner.html" class="muted">Partner portal</a><span class="muted">·</span><a href="admin.html" class="muted">Admin console</a>
+  </div>
+</div>
+  </div>
+</div>
+
+  <div class="theme-panel" id="themePanel">
+    <div class="d-flex justify-content-between align-items-center px-3 py-2 border-bottom border-line">
+      <span style="font-size:.78rem;font-weight:600;color:var(--dp-ink)">Appearance</span>
+      <button class="btn-close btn-close-sm" type="button" onclick="document.getElementById('themePanel').classList.remove('open')" aria-label="Close"></button>
+    </div>
+    <div class="tp-body">
+      <div class="kicker mb-2">Mode</div>
+      <div class="pill-group w-100 mb-3">
+        <button class="pill flex-fill" data-theme-option="light"><i class="bi bi-sun"></i> Light</button>
+        <button class="pill flex-fill" data-theme-option="dark"><i class="bi bi-moon-stars"></i> Dark</button>
+        <button class="pill flex-fill" data-theme-option="auto"><i class="bi bi-display"></i> Auto</button>
+      </div>
+      <div class="kicker mb-2">Theme preset</div>
+      <div class="row g-2 mb-3">
+        <div class="col-6"><button class="preset" data-preset-option="ivory"><span class="sw"><span style="background:#F8F6F0"></span><span style="background:#172B36"></span><span style="background:#C5A46D"></span></span><span class="nm">Ivory Classic</span></button></div>
+        <div class="col-6"><button class="preset" data-preset-option="midnight"><span class="sw"><span style="background:#101C24"></span><span style="background:#F1EDE4"></span><span style="background:#5FB3AE"></span></span><span class="nm">Midnight Navy</span></button></div>
+        <div class="col-6"><button class="preset" data-preset-option="coastal"><span class="sw"><span style="background:#F3F7F6"></span><span style="background:#123A3B"></span><span style="background:#2D7374"></span></span><span class="nm">Coastal Teal</span></button></div>
+        <div class="col-6"><button class="preset" data-preset-option="sunset"><span class="sw"><span style="background:#FAF3EC"></span><span style="background:#2E2016"></span><span style="background:#C07A45"></span></span><span class="nm">Sunset Gold</span></button></div>
+      </div>
+      <div class="d-flex justify-content-between align-items-center">
+        <span style="font-size:.75rem;color:var(--dp-ink)">Compact layout</span>
+        <div class="form-check form-switch m-0"><input class="form-check-input" type="checkbox" id="compactToggle" onchange="document.body.classList.toggle('compact', this.checked)"></div>
+      </div>
+      <div class="d-flex justify-content-between mt-3">
+        <small class="text-muted">Saved to your browser</small>
+        <button class="btn btn-ghost p-0" onclick="localStorage.removeItem('dp-theme');localStorage.removeItem('dp-preset');location.reload()">Reset</a>
+      </div>
+    </div>
+  </div>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="assets/js/app.js"></script>
+</body>
+</html>

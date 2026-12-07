@@ -1,0 +1,374 @@
+<!doctype html>
+<html lang="en" data-bs-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>El Nido, Palawan · DRESSPH HOTELS</title>
+<meta name="description" content="El Nido travel guide — attractions, best season, getting there and 116 verified stays.">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+<link href="assets/css/style.css" rel="stylesheet">
+
+</head>
+<body>
+
+  <div class="topbar py-2 d-none d-lg-block">
+    <div class="container container-wide d-flex justify-content-between align-items-center">
+      <div class="d-flex gap-4">
+        <span><i class="bi bi-telephone me-1"></i> +63 2 8888 0000</span>
+        <span><i class="bi bi-clock me-1"></i> Support 6am – 12mn daily</span>
+        <span><i class="bi bi-geo-alt me-1"></i> Manila, Philippines</span>
+      </div>
+      <div class="d-flex gap-4 align-items-center">
+        <a href="partner.html">Partner portal</a>
+        <a href="admin.html">Admin console</a>
+        <a href="sitemap.html">Prototype map</a>
+        <span class="badge-demo">DEMO DATA</span>
+      </div>
+    </div>
+  </div>
+  <header class="site-header">
+    <nav class="navbar navbar-expand-lg container container-wide">
+      <a class="brandmark" href="index.html">
+        <span class="mark">D</span>
+        <span><span class="name d-block">DRESSPH</span><span class="sub d-block">HOTELS</span></span>
+      </a>
+      <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navMain"><span class="navbar-toggler-icon"></span></button>
+      <div class="collapse navbar-collapse justify-content-center" id="navMain">
+        <ul class="navbar-nav">
+          <li class="nav-item"><a class="nav-link " href="index.html">Home</a></li><li class="nav-item"><a class="nav-link active" href="destinations.html">Destinations</a></li><li class="nav-item"><a class="nav-link " href="hotels.html">Hotels & Resorts</a></li><li class="nav-item"><a class="nav-link " href="guides.html">Experiences</a></li><li class="nav-item"><a class="nav-link " href="guides.html">Travel Guides</a></li><li class="nav-item"><a class="nav-link " href="about.html">About Us</a></li>
+        </ul>
+      </div>
+      <div class="d-flex align-items-center gap-2">
+        <button class="btn-icon" id="themeToggle" title="Appearance" aria-label="Appearance"><i class="bi bi-sun-moon" id="themeIcon"></i></button>
+        <a class="btn btn-ghost d-none d-md-inline-block" href="login.html">Sign in</a>
+        <a class="btn btn-gold" href="hotels.html">Book your stay <i class="bi bi-arrow-up-right ms-1"></i></a>
+      </div>
+    </nav>
+  </header>
+  
+  <div class="theme-panel" id="themePanel">
+    <div class="d-flex justify-content-between align-items-center px-3 py-2 border-bottom border-line">
+      <span style="font-size:.78rem;font-weight:600;color:var(--dp-ink)">Appearance</span>
+      <button class="btn-close btn-close-sm" type="button" onclick="document.getElementById('themePanel').classList.remove('open')" aria-label="Close"></button>
+    </div>
+    <div class="tp-body">
+      <div class="kicker mb-2">Mode</div>
+      <div class="pill-group w-100 mb-3">
+        <button class="pill flex-fill" data-theme-option="light"><i class="bi bi-sun"></i> Light</button>
+        <button class="pill flex-fill" data-theme-option="dark"><i class="bi bi-moon-stars"></i> Dark</button>
+        <button class="pill flex-fill" data-theme-option="auto"><i class="bi bi-display"></i> Auto</button>
+      </div>
+      <div class="kicker mb-2">Theme preset</div>
+      <div class="row g-2 mb-3">
+        <div class="col-6"><button class="preset" data-preset-option="ivory"><span class="sw"><span style="background:#F8F6F0"></span><span style="background:#172B36"></span><span style="background:#C5A46D"></span></span><span class="nm">Ivory Classic</span></button></div>
+        <div class="col-6"><button class="preset" data-preset-option="midnight"><span class="sw"><span style="background:#101C24"></span><span style="background:#F1EDE4"></span><span style="background:#5FB3AE"></span></span><span class="nm">Midnight Navy</span></button></div>
+        <div class="col-6"><button class="preset" data-preset-option="coastal"><span class="sw"><span style="background:#F3F7F6"></span><span style="background:#123A3B"></span><span style="background:#2D7374"></span></span><span class="nm">Coastal Teal</span></button></div>
+        <div class="col-6"><button class="preset" data-preset-option="sunset"><span class="sw"><span style="background:#FAF3EC"></span><span style="background:#2E2016"></span><span style="background:#C07A45"></span></span><span class="nm">Sunset Gold</span></button></div>
+      </div>
+      <div class="d-flex justify-content-between align-items-center">
+        <span style="font-size:.75rem;color:var(--dp-ink)">Compact layout</span>
+        <div class="form-check form-switch m-0"><input class="form-check-input" type="checkbox" id="compactToggle" onchange="document.body.classList.toggle('compact', this.checked)"></div>
+      </div>
+      <div class="d-flex justify-content-between mt-3">
+        <small class="text-muted">Saved to your browser</small>
+        <button class="btn btn-ghost p-0" onclick="localStorage.removeItem('dp-theme');localStorage.removeItem('dp-preset');location.reload()">Reset</a>
+      </div>
+    </div>
+  </div>
+<main>
+<section class="position-relative" style="min-height:460px;display:flex;align-items:flex-end;background:var(--dp-navy)">
+  <div class="position-absolute top-0 start-0 w-100 h-100"><img src="" alt="El Nido limestone cliffs and lagoon" class="w-100 h-100" style="object-fit:cover"></div>
+  <div class="position-absolute top-0 start-0 w-100 h-100" style="background:linear-gradient(180deg,rgba(14,31,39,.55),rgba(14,31,39,.35) 40%,rgba(14,31,39,.92))"></div>
+  <div class="container container-wide position-relative" style="padding:40px 0 48px">
+    <nav aria-label="breadcrumb" class="mb-3"><ol class="breadcrumb mb-0" style="font-size:.72rem">
+      <li class="breadcrumb-item"><a href="destinations.html" style="color:#dcd6c8">Destinations</a></li>
+      <li class="breadcrumb-item active" style="color:#fff">Palawan · El Nido</li>
+    </ol></nav>
+    <div class="eyebrow eyebrow-gold mb-2">Luzon · Palawan</div>
+    <h1 class="text-white mb-2">El Nido</h1>
+    <p style="color:#dcd6c8;max-width:56ch" class="mb-3">Limestone towers over turquoise water, 45 islands in Bacuit Bay, and a town that still closes early enough for you to hear the sea.</p>
+    <div class="d-flex flex-wrap gap-2">
+      <span class="chip" style="border-color:rgba(255,255,255,.35);color:#fff">116 verified stays</span><span class="chip" style="border-color:rgba(255,255,255,.35);color:#fff">Best Nov – May</span><span class="chip" style="border-color:rgba(255,255,255,.35);color:#fff">2h 10m from Manila</span><span class="chip" style="border-color:rgba(255,255,255,.35);color:#fff">5 islands to hop</span>
+    </div>
+  </div>
+</section>
+
+<section class="section-tight">
+  <div class="container container-wide">
+    <div class="row g-5">
+      <div class="col-lg-8">
+        <div class="eyebrow mb-2">About El Nido</div>
+        <h2 class="mb-3">A bay of forty-five islands</h2>
+        <p>El Nido sits at the northern tip of Palawan, where the limestone karst of Bacuit Bay breaks into 45 islands and islets. The draw is the water: Big Lagoon and Small Lagoon at sunrise, Secret Beach through a crack in the rock, and reefs that start metres from the sand.</p>
+        <p>The town itself is small and walkable, with Corong-Corong a quieter strip of beachfront stays a ten-minute tricycle ride south. Peak season runs from November to May, when the northeast monsoon keeps the bay flat and the island-hopping routes open.</p>
+
+        <h3 class="mt-4 mb-3">Popular attractions</h3>
+        <div class="row g-3 mb-4">
+          
+              <div class="col-sm-6">
+                <div class="card overflow-hidden h-100">
+                  <div class="image-ph" style="height:150px"><img src="" alt="Big Lagoon" class=""></div>
+                  <div class="card-pad py-2">
+                    <h5 class="mb-0" style="font-size:1rem">Big Lagoon</h5>
+                    <div style="font-size:.72rem;color:var(--dp-muted)">Boat · 25 min</div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-sm-6">
+                <div class="card overflow-hidden h-100">
+                  <div class="image-ph" style="height:150px"><img src="" alt="Small Lagoon" class=""></div>
+                  <div class="card-pad py-2">
+                    <h5 class="mb-0" style="font-size:1rem">Small Lagoon</h5>
+                    <div style="font-size:.72rem;color:var(--dp-muted)">Kayak · 30 min</div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-sm-6">
+                <div class="card overflow-hidden h-100">
+                  <div class="image-ph" style="height:150px"><img src="" alt="Secret Beach" class=""></div>
+                  <div class="card-pad py-2">
+                    <h5 class="mb-0" style="font-size:1rem">Secret Beach</h5>
+                    <div style="font-size:.72rem;color:var(--dp-muted)">Boat · 40 min</div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-sm-6">
+                <div class="card overflow-hidden h-100">
+                  <div class="image-ph" style="height:150px"><img src="" alt="Nacpan Beach" class=""></div>
+                  <div class="card-pad py-2">
+                    <h5 class="mb-0" style="font-size:1rem">Nacpan Beach</h5>
+                    <div style="font-size:.72rem;color:var(--dp-muted)">Tricycle · 45 min</div>
+                  </div>
+                </div>
+              </div>
+        </div>
+
+        <h3 class="mb-3">Where to stay in El Nido</h3>
+        <div class="row g-3">
+          <div class="col-md-4">
+<article class="stay-card">
+  <div class="stay-media">
+    <img src="" alt="DressPH Ocean Resort — El Nido, Palawan" class="">
+    <span class="tag">GUEST FAVOURITE</span>
+    <button class="stay-fav" data-fav="dressph" aria-label="Save DressPH Ocean Resort"><i class="bi bi-heart"></i></button>
+  </div>
+  <div class="stay-body">
+    <div class="d-flex justify-content-between align-items-start gap-2">
+      <h4 class="mb-0">DressPH Ocean Resort</h4>
+      <span class="score-pill">9.2</span>
+    </div>
+    <div class="d-flex align-items-center gap-1 mb-2">
+      <i class="bi bi-geo-alt" style="font-size:.7rem;color:var(--dp-muted)"></i>
+      <span style="font-size:.75rem;color:var(--dp-muted)">El Nido, Palawan</span>
+    </div>
+    <div class="d-flex align-items-center gap-2 mb-3">
+      <i class="bi bi-star-fill" style="color:var(--dp-gold);font-size:.7rem"></i> <i class="bi bi-star-fill" style="color:var(--dp-gold);font-size:.7rem"></i> <i class="bi bi-star-fill" style="color:var(--dp-gold);font-size:.7rem"></i> <i class="bi bi-star-fill" style="color:var(--dp-gold);font-size:.7rem"></i> <i class="bi bi-star-fill" style="color:var(--dp-gold);font-size:.7rem"></i><span style="font-size:.7rem;color:var(--dp-muted)">(312 reviews)</span>
+    </div>
+    <div class="d-flex justify-content-between align-items-end pt-2 border-top border-line">
+      <div><span class="price">₱8,450</span> <small class="muted">/ night</small></div>
+      <a class="btn btn-ghost p-0" href="hotel.html" style="font-size:.72rem">View stay <i class="bi bi-arrow-right"></i></a>
+    </div>
+  </div>
+</article></div><div class="col-md-4">
+<article class="stay-card">
+  <div class="stay-media">
+    <img src="" alt="Azure Coast Resort — Boracay, Aklan" class="">
+    <span class="tag">BEACHFRONT</span>
+    <button class="stay-fav" data-fav="azure" aria-label="Save Azure Coast Resort"><i class="bi bi-heart"></i></button>
+  </div>
+  <div class="stay-body">
+    <div class="d-flex justify-content-between align-items-start gap-2">
+      <h4 class="mb-0">Azure Coast Resort</h4>
+      <span class="score-pill">9.0</span>
+    </div>
+    <div class="d-flex align-items-center gap-1 mb-2">
+      <i class="bi bi-geo-alt" style="font-size:.7rem;color:var(--dp-muted)"></i>
+      <span style="font-size:.75rem;color:var(--dp-muted)">Boracay, Aklan</span>
+    </div>
+    <div class="d-flex align-items-center gap-2 mb-3">
+      <i class="bi bi-star-fill" style="color:var(--dp-gold);font-size:.7rem"></i> <i class="bi bi-star-fill" style="color:var(--dp-gold);font-size:.7rem"></i> <i class="bi bi-star-fill" style="color:var(--dp-gold);font-size:.7rem"></i> <i class="bi bi-star-fill" style="color:var(--dp-gold);font-size:.7rem"></i> <i class="bi bi-star-fill" style="color:var(--dp-gold);font-size:.7rem"></i><span style="font-size:.7rem;color:var(--dp-muted)">(486 reviews)</span>
+    </div>
+    <div class="d-flex justify-content-between align-items-end pt-2 border-top border-line">
+      <div><span class="price">₱12,200</span> <small class="muted">/ night</small></div>
+      <a class="btn btn-ghost p-0" href="hotel.html" style="font-size:.72rem">View stay <i class="bi bi-arrow-right"></i></a>
+    </div>
+  </div>
+</article></div><div class="col-md-4">
+<article class="stay-card">
+  <div class="stay-media">
+    <img src="" alt="Highlands Retreat — Baguio, Benguet" class="">
+    <span class="tag">MOUNTAIN</span>
+    <button class="stay-fav" data-fav="highlands" aria-label="Save Highlands Retreat"><i class="bi bi-heart"></i></button>
+  </div>
+  <div class="stay-body">
+    <div class="d-flex justify-content-between align-items-start gap-2">
+      <h4 class="mb-0">Highlands Retreat</h4>
+      <span class="score-pill">8.8</span>
+    </div>
+    <div class="d-flex align-items-center gap-1 mb-2">
+      <i class="bi bi-geo-alt" style="font-size:.7rem;color:var(--dp-muted)"></i>
+      <span style="font-size:.75rem;color:var(--dp-muted)">Baguio, Benguet</span>
+    </div>
+    <div class="d-flex align-items-center gap-2 mb-3">
+      <i class="bi bi-star-fill" style="color:var(--dp-gold);font-size:.7rem"></i> <i class="bi bi-star-fill" style="color:var(--dp-gold);font-size:.7rem"></i> <i class="bi bi-star-fill" style="color:var(--dp-gold);font-size:.7rem"></i> <i class="bi bi-star-fill" style="color:var(--dp-gold);font-size:.7rem"></i><span style="font-size:.7rem;color:var(--dp-muted)">(174 reviews)</span>
+    </div>
+    <div class="d-flex justify-content-between align-items-end pt-2 border-top border-line">
+      <div><span class="price">₱4,800</span> <small class="muted">/ night</small></div>
+      <a class="btn btn-ghost p-0" href="hotel.html" style="font-size:.72rem">View stay <i class="bi bi-arrow-right"></i></a>
+    </div>
+  </div>
+</article></div>
+        </div>
+
+        <h3 class="mt-5 mb-3">Getting there</h3>
+        
+            <div class="d-flex gap-3 align-items-start py-3 border-bottom border-line">
+              <div class="icon-box" style="width:36px;height:36px"><i class="bi bi-airplane"></i></div>
+              <div><div style="font-weight:600;color:var(--dp-ink);font-size:.88rem">Fly to Lio Airport (ENI)</div>
+              <div style="font-size:.82rem;color:var(--dp-muted)">1h 20m from Manila or Cebu. 4 flights daily, seasonal. Airport transfers 15–25 min to Corong-Corong.</div></div>
+            </div>
+            <div class="d-flex gap-3 align-items-start py-3 border-bottom border-line">
+              <div class="icon-box" style="width:36px;height:36px"><i class="bi bi-airplane-fill"></i></div>
+              <div><div style="font-weight:600;color:var(--dp-ink);font-size:.88rem">Fly to Puerto Princesa (PPS)</div>
+              <div style="font-size:.82rem;color:var(--dp-muted)">Then a 5–6 hour van ride north. Cheaper fares, longer day — most travellers take the 7:00 AM shuttle.</div></div>
+            </div>
+            <div class="d-flex gap-3 align-items-start py-3 border-bottom border-line">
+              <div class="icon-box" style="width:36px;height:36px"><i class="bi bi-water"></i></div>
+              <div><div style="font-weight:600;color:var(--dp-ink);font-size:.88rem">Boat from Coron</div>
+              <div style="font-size:.82rem;color:var(--dp-muted)">Fast ferry, 3h 30m, twice weekly. Only runs in calm season; check the schedule a week ahead.</div></div>
+            </div>
+      </div>
+
+      <aside class="col-lg-4">
+        <div class="card card-pad mb-3 bg-soft border-0">
+          <h5 class="mb-3" style="font-size:1rem">Travel essentials</h5>
+          <div class="d-flex justify-content-between py-2 border-bottom border-line" style="font-size:.8rem"><span class="muted">Best time to visit</span><span style="font-weight:600;color:var(--dp-ink)">November – May</span></div><div class="d-flex justify-content-between py-2 border-bottom border-line" style="font-size:.8rem"><span class="muted">Average stay</span><span style="font-weight:600;color:var(--dp-ink)">4 – 6 nights</span></div><div class="d-flex justify-content-between py-2 border-bottom border-line" style="font-size:.8rem"><span class="muted">Currency</span><span style="font-weight:600;color:var(--dp-ink)">Philippine peso (₱)</span></div><div class="d-flex justify-content-between py-2 border-bottom border-line" style="font-size:.8rem"><span class="muted">Language</span><span style="font-weight:600;color:var(--dp-ink)">Filipino · English</span></div><div class="d-flex justify-content-between py-2 border-bottom border-line" style="font-size:.8rem"><span class="muted">Airport</span><span style="font-weight:600;color:var(--dp-ink)">Lio (ENI) · 20 min</span></div>
+        </div>
+        <div class="card card-pad mb-3">
+          <h5 class="mb-2" style="font-size:1rem">Weather in March</h5>
+          <p style="font-size:.72rem;color:var(--dp-muted)">Typical conditions · demonstration data</p>
+          <div class="row g-2 text-center">
+            <div class="col"><div class="p-2 rounded-1" style="background:var(--dp-soft)"><div style="font-size:.65rem;color:var(--dp-muted)">Tue</div><i class="bi bi-sun" style="color:var(--dp-gold)"></i><div style="font-size:.78rem;font-weight:600">31°</div></div></div><div class="col"><div class="p-2 rounded-1" style="background:var(--dp-soft)"><div style="font-size:.65rem;color:var(--dp-muted)">Wed</div><i class="bi bi-sun" style="color:var(--dp-gold)"></i><div style="font-size:.78rem;font-weight:600">32°</div></div></div><div class="col"><div class="p-2 rounded-1" style="background:var(--dp-soft)"><div style="font-size:.65rem;color:var(--dp-muted)">Thu</div><i class="bi bi-cloud-sun" style="color:var(--dp-gold)"></i><div style="font-size:.78rem;font-weight:600">30°</div></div></div><div class="col"><div class="p-2 rounded-1" style="background:var(--dp-soft)"><div style="font-size:.65rem;color:var(--dp-muted)">Fri</div><i class="bi bi-cloud-rain" style="color:var(--dp-gold)"></i><div style="font-size:.78rem;font-weight:600">29°</div></div></div><div class="col"><div class="p-2 rounded-1" style="background:var(--dp-soft)"><div style="font-size:.65rem;color:var(--dp-muted)">Sat</div><i class="bi bi-sun" style="color:var(--dp-gold)"></i><div style="font-size:.78rem;font-weight:600">31°</div></div></div>
+          </div>
+        </div>
+        <div class="card card-pad bg-navy border-0 mb-3">
+          <h5 class="text-white mb-2" style="font-size:1.1rem">Plan an El Nido stay</h5>
+          <p style="color:#b9c4c6;font-size:.78rem">Enter your dates and we'll hold the best available rates across 116 verified properties.</p>
+          <label class="form-label" style="color:#8fa3a8;font-size:.65rem">CHECK-IN</label>
+          <input type="date" class="form-control mb-2" value="2025-03-12">
+          <label class="form-label" style="color:#8fa3a8;font-size:.65rem">CHECK-OUT</label>
+          <input type="date" class="form-control mb-3" value="2025-03-16">
+          <a class="btn btn-gold w-100" href="hotels.html">Search stays <i class="bi bi-arrow-right ms-1"></i></a>
+        </div>
+        <div class="card card-pad">
+          <h5 class="mb-3" style="font-size:1rem">Nearby destinations</h5>
+          <a class="d-flex gap-3 align-items-center py-2 text-decoration-none" href="hotels.html">
+              <div class="image-ph" style="width:52px;height:44px;border-radius:2px;flex:none"><img src="" alt="Coron" class=""></div>
+              <div class="flex-grow-1"><div style="font-family:var(--dp-display);font-size:.98rem;color:var(--dp-ink)">Coron</div><div style="font-size:.68rem;color:var(--dp-muted)">Palawan · 64 stays</div></div>
+              <i class="bi bi-chevron-right" style="font-size:.7rem;color:var(--dp-muted)"></i></a><a class="d-flex gap-3 align-items-center py-2 text-decoration-none" href="hotels.html">
+              <div class="image-ph" style="width:52px;height:44px;border-radius:2px;flex:none"><img src="" alt="Puerto Princesa" class=""></div>
+              <div class="flex-grow-1"><div style="font-family:var(--dp-display);font-size:.98rem;color:var(--dp-ink)">Puerto Princesa</div><div style="font-size:.68rem;color:var(--dp-muted)">Palawan · 38 stays</div></div>
+              <i class="bi bi-chevron-right" style="font-size:.7rem;color:var(--dp-muted)"></i></a><a class="d-flex gap-3 align-items-center py-2 text-decoration-none" href="hotels.html">
+              <div class="image-ph" style="width:52px;height:44px;border-radius:2px;flex:none"><img src="" alt="San Vicente" class=""></div>
+              <div class="flex-grow-1"><div style="font-family:var(--dp-display);font-size:.98rem;color:var(--dp-ink)">San Vicente</div><div style="font-size:.68rem;color:var(--dp-muted)">Palawan · 22 stays</div></div>
+              <i class="bi bi-chevron-right" style="font-size:.7rem;color:var(--dp-muted)"></i></a>
+        </div>
+      </aside>
+    </div>
+  </div>
+</section></main>
+
+  <footer class="site-footer">
+    <div class="container container-wide">
+      <div class="row g-4">
+        <div class="col-lg-4">
+          <a class="brandmark mb-3" href="index.html">
+            <span class="mark" style="background:var(--dp-gold);color:var(--dp-navy)">D</span>
+            <span><span class="name d-block">DRESSPH</span><span class="sub d-block">HOTELS</span></span>
+          </a>
+          <p style="font-size:.82rem;max-width:34ch">A Philippine booking platform for travellers who want to stay somewhere with a story. Manila-based, island-obsessed.</p>
+          <div class="d-flex gap-2 mt-3">
+            <a class="btn-icon" style="background:transparent;border-color:rgba(255,255,255,.2);color:#b9c4c6" href="#"><i class="bi bi-instagram"></i></a><a class="btn-icon" style="background:transparent;border-color:rgba(255,255,255,.2);color:#b9c4c6" href="#"><i class="bi bi-facebook"></i></a><a class="btn-icon" style="background:transparent;border-color:rgba(255,255,255,.2);color:#b9c4c6" href="#"><i class="bi bi-linkedin"></i></a><a class="btn-icon" style="background:transparent;border-color:rgba(255,255,255,.2);color:#b9c4c6" href="#"><i class="bi bi-youtube"></i></a>
+          </div>
+        </div>
+        <div class="col-6 col-lg-2">
+          <h6>Explore</h6>
+          <ul class="list-unstyled d-grid gap-2">
+            <li><a href="destinations.html">Destinations</a></li>
+            <li><a href="hotels.html">Hotels & resorts</a></li>
+            <li><a href="guides.html">Experiences</a></li>
+            <li><a href="guides.html">Travel guides</a></li>
+            <li><a href="destination-el-nido.html">El Nido guide</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-lg-2">
+          <h6>Company</h6>
+          <ul class="list-unstyled d-grid gap-2">
+            <li><a href="about.html">About DRESSPH</a></li>
+            <li><a href="about.html#team">Our team</a></li>
+            <li><a href="partner.html">Partner with us</a></li>
+            <li><a href="admin-approvals.html">Partner onboarding</a></li>
+            <li><a href="about.html#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-lg-2">
+          <h6>Manage</h6>
+          <ul class="list-unstyled d-grid gap-2">
+            <li><a href="account.html">Customer dashboard</a></li>
+            <li><a href="account-reservations.html">My reservations</a></li>
+            <li><a href="account-saved.html">Saved stays</a></li>
+            <li><a href="partner.html">Partner dashboard</a></li>
+            <li><a href="admin.html">Admin console</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-lg-2">
+          <h6>Support</h6>
+          <ul class="list-unstyled d-grid gap-2">
+            <li><a href="about.html#faq">Help centre</a></li>
+            <li><a href="booking.html">Booking policy</a></li>
+            <li><a href="booking.html">Cancellation</a></li>
+            <li><a href="sitemap.html">Prototype map</a></li>
+            <li><a href="#" data-action="reply">Chat with us</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom d-flex flex-wrap justify-content-between gap-3">
+        <span>© <span id="year">2025</span> DressPH Hotels. Demonstration project — all properties, guests and figures are illustrative.</span>
+        <span class="d-flex gap-2 align-items-center">
+          Secure payments
+          <span style="border:1px solid rgba(255,255,255,.2);padding:.15rem .4rem;border-radius:2px;font-size:.55rem;letter-spacing:.08em">VISA</span><span style="border:1px solid rgba(255,255,255,.2);padding:.15rem .4rem;border-radius:2px;font-size:.55rem;letter-spacing:.08em">MASTERCARD</span><span style="border:1px solid rgba(255,255,255,.2);padding:.15rem .4rem;border-radius:2px;font-size:.55rem;letter-spacing:.08em">GCASH</span><span style="border:1px solid rgba(255,255,255,.2);padding:.15rem .4rem;border-radius:2px;font-size:.55rem;letter-spacing:.08em">MAYA</span>
+        </span>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="backToTop" aria-label="Back to top"><i class="bi bi-arrow-up"></i></button>
+  <button class="chat-fab" id="chatFab" aria-label="Support chat"><i class="bi bi-chat-dots"></i><span class="dot">1</span></button>
+  <div class="chat-panel" id="chatPanel">
+    <div class="chat-head">
+      <span class="avatar" style="background:#2e4652;color:var(--dp-gold)">MR</span>
+      <div class="flex-grow-1">
+        <div class="nm">Mika · DRESSPH Support</div>
+        <div class="st"><i class="bi bi-circle-fill" style="font-size:.35rem;color:#4fbf95"></i> Online · replies in ~2 min</div>
+      </div>
+      <button class="btn btn-sm text-white p-0" id="chatClose" aria-label="Close chat"><i class="bi bi-x-lg"></i></button>
+    </div>
+    <div class="chat-body" id="chatBody">
+      <div class="msg in">Hi! Planning a Palawan trip? I can check availability at DressPH Ocean Resort for 12–16 March.<span class="time">Mika · 2:04 PM</span></div>
+    </div>
+    <div class="chat-quick">
+      <button class="chip" data-quick="availability" style="font-size:.66rem">Check availability</button>
+      <button class="chip" data-quick="transfer" style="font-size:.66rem">Airport transfer</button>
+      <button class="chip" data-quick="cancellation" style="font-size:.66rem">Cancellation policy</button>
+    </div>
+    <form class="chat-input" id="chatForm">
+      <input id="chatInput" type="text" placeholder="Type your message…" aria-label="Message">
+      <button type="submit" aria-label="Send"><i class="bi bi-send"></i></button>
+    </form>
+  </div>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="assets/js/app.js"></script>
+
+</body>
+</html>
