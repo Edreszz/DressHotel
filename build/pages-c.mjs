@@ -254,7 +254,7 @@ export const sitemapPage = () => {
     ["Authentication", [["login.html", "Sign in"], ["register.html", "Create account"], ["forgot-password.html", "Reset password"], ["verify.html", "Two-factor verification"]]],
     ["Customer account", [["account.html", "Dashboard overview"], ["account-reservations.html", "My reservations"], ["account-saved.html", "Saved hotels"]]],
     ["Hotel partner portal", [["partner.html", "Dashboard"], ["partner-reservations.html", "Reservations"], ["partner-calendar.html", "Booking calendar"], ["partner-rooms.html", "Room management"], ["partner-pricing.html", "Inventory & pricing"], ["partner-guests.html", "Guest management"], ["partner-reviews.html", "Reviews & reputation"], ["partner-promotions.html", "Promotions"], ["partner-analytics.html", "Analytics & reports"], ["partner-payments.html", "Payments & financials"], ["partner-settings.html", "Property settings & staff"]]],
-    ["Super admin console", [["admin.html", "Platform overview"], ["admin-users.html", "User management"], ["admin-approvals.html", "Hotel partner approval"], ["admin-reservations.html", "Platform reservations"], ["admin-commissions.html", "Commissions & revenue"], ["admin-content.html", "Destinations & content"], ["admin-support.html", "Support center"], ["admin-settings.html", "System settings & audit logs"]]],
+    ["Super admin console", [["admin.html", "Platform overview"], ["admin-users.html", "User management"], ["admin-approvals.html", "Hotel partner approval"], ["admin-reservations.html", "Platform reservations"], ["admin-commissions.html", "Commissions & revenue"], ["admin-content.html", "Destinations & content"], ["admin-reviews.html", "Reviews moderation"], ["admin-promotions.html", "Promotions"], ["admin-support.html", "Support center"], ["admin-settings.html", "System settings & audit logs"]]],
   ];
   return publicPage({
     title: "Prototype map",
@@ -265,7 +265,7 @@ export const sitemapPage = () => {
   <div class="container container-wide">
     <div class="eyebrow mb-2">Prototype map</div>
     <h1 class="mb-2">Every screen, connected.</h1>
-    <p class="lead-sm max-60 mb-0">37 pages across four products. Every navigation item, table action and call to action on this site leads somewhere real.</p>
+    <p class="lead-sm max-60 mb-0">39 pages across four products. Every navigation item, table action and call to action on this site leads somewhere real.</p>
   </div>
 </section>
 <section class="section">

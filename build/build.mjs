@@ -141,7 +141,7 @@ fs.writeFileSync(
 A complete, clickable front-end for the DRESSPH HOTELS platform: a Philippine hotel
 booking website, a customer account area, a hotel partner portal and a super-admin console.
 
-**38 pages · Bootstrap 5 · vanilla JS · no build step required to view.**
+**39 pages · Bootstrap 5 · vanilla JS · no build step required to view.**
 
 ## Run it
 
